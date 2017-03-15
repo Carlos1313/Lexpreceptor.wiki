@@ -1,0 +1,1 @@
+este es el código de la interfaz principal del sistema
